@@ -124,13 +124,13 @@
 <text x="25" y="414" fill="#6e7681" xml:space="preserve">$ uptime --since 2021</text>
 <text x="390" y="45" xml:space="preserve"><tspan fill="#58a6ff">vagabond@github </tspan><tspan fill="#484f58">──────────────────────────────────</tspan></text>
 <text x="390" y="87" xml:space="preserve"><tspan fill="#ffa657">OS: </tspan><tspan fill="#484f58">....................</tspan> <tspan fill="#c9d1d9">macOS, Linux</tspan></text>
-<text x="390" y="108" xml:space="preserve"><tspan fill="#ffa657">Uptime: </tspan><tspan fill="#484f58">................</tspan> <tspan fill="#c9d1d9">4 years, 11 months</tspan></text>
+<text x="390" y="108" xml:space="preserve"><tspan fill="#ffa657">Uptime: </tspan><tspan fill="#484f58">................</tspan> <tspan fill="#c9d1d9">5 years, 1 month</tspan></text>
 <text x="390" y="129" xml:space="preserve"><tspan fill="#ffa657">Host: </tspan><tspan fill="#484f58">..................</tspan> <tspan fill="#c9d1d9">Shanghai, CN</tspan></text>
 <text x="390" y="150" xml:space="preserve"><tspan fill="#ffa657">Kernel: </tspan><tspan fill="#484f58">................</tspan> <tspan fill="#c9d1d9">AI Agent Engineer</tspan></text>
-<text x="390" y="171" xml:space="preserve"><tspan fill="#ffa657">IDE: </tspan><tspan fill="#484f58">...................</tspan> <tspan fill="#c9d1d9">pi, Claude Code</tspan></text>
-<text x="390" y="205" xml:space="preserve"><tspan fill="#ffa657">Lang.Programming: </tspan><tspan fill="#484f58">......</tspan> <tspan fill="#c9d1d9">TypeScript, Python</tspan></text>
+<text x="390" y="171" xml:space="preserve"><tspan fill="#ffa657">IDE: </tspan><tspan fill="#484f58">...................</tspan> <tspan fill="#c9d1d9">opencode</tspan></text>
+<text x="390" y="205" xml:space="preserve"><tspan fill="#ffa657">Lang.Programming: </tspan><tspan fill="#484f58">......</tspan> <tspan fill="#c9d1d9">TypeScript, Rust, Go</tspan></text>
 <text x="390" y="226" xml:space="preserve"><tspan fill="#ffa657">Lang.Natural: </tspan><tspan fill="#484f58">..........</tspan> <tspan fill="#c9d1d9">Chinese, English</tspan></text>
-<text x="390" y="247" xml:space="preserve"><tspan fill="#ffa657">Hobbies: </tspan><tspan fill="#484f58">...............</tspan> <tspan fill="#c9d1d9">Photography, Homelab</tspan></text>
+<text x="390" y="247" xml:space="preserve"><tspan fill="#ffa657">Hobbies: </tspan><tspan fill="#484f58">...............</tspan> <tspan fill="#c9d1d9">Photography</tspan></text>
 <text x="390" y="281" xml:space="preserve"><tspan fill="#58a6ff">─ Contact </tspan><tspan fill="#484f58">──────────────────────────────────</tspan></text>
 <text x="390" y="302" xml:space="preserve"><tspan fill="#ffa657">Email: </tspan><tspan fill="#484f58">.................</tspan> <tspan fill="#c9d1d9">1162844453@qq.com</tspan></text>
 <text x="390" y="323" xml:space="preserve"><tspan fill="#ffa657">Blog: </tspan><tspan fill="#484f58">..................</tspan> <tspan fill="#c9d1d9">vagab0nd.site</tspan></text>
